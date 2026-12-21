@@ -87,10 +87,10 @@ export default defineConfig({
 })
 ```
 
-Si se genera `MiPortafolio/`, pero su contenido se publica directamente en
-`http://localhost/`, utiliza `base: '/'` y conserva `outDir: 'MiPortafolio'`.
+Si se genera la carpeta `MiPortafolio`, pero su contenido se publica directamente en
+`http://localhost/MiPortafolio/`, utiliza `el hash '#' despues de '/' ` ya que se usa `react-router` ejemplo `http://localhost/MiPortafolio/#vista1`.
 
-Cuando cambies `outDir`, actualiza también:
+### Configurar los archivos que ignoran a otros
 
 ```text
 .gitignore                                      /MiPortafolio/

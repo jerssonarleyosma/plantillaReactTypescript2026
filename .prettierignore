@@ -1,5 +1,5 @@
 node_modules/
-Plantilla/
-dist/
-public/**/*.svg
+/Plantilla/
+/dist/
+/public/**/*.svg
 package-lock.json

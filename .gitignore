@@ -73,7 +73,6 @@ web_modules/
 .next
 out
 .nuxt
-dist
 .cache/
 .vuepress/dist
 .temp
@@ -109,6 +108,7 @@ $RECYCLE.BIN/
 ### Project ###
 /Plantilla/
 /dist-ssr/
+/dist/
 *.local
 
 # End of https://www.toptal.com/developers/gitignore/api/windows,linux,macos,node
